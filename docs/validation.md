@@ -23,4 +23,9 @@ locally). It streams all 48 records from PhysioNet, scores both detectors agains
 annotations with a 150 ms window (ANSI/AAMI EC57), and commits the table to
 [`benchmarks/results.md`](https://github.com/tzovaravasiliki/ecg-analyzer/blob/main/benchmarks/results.md).
 
-For reference, the original Pan-Tompkins paper reported 99.3 % of beats detected on this database.
+| Detector | Sensitivity | +P (PPV) | F1 | Mean timing error |
+|---|---:|---:|---:|---:|
+| Offline (zero-phase) | 99.37 % | 99.19 % | 99.28 % | 4.5 ms |
+| Streaming (causal) | 99.04 % | 99.69 % | 99.37 % | 10.4 ms |
+
+48 records, 109,494 annotated beats. For reference, the original Pan-Tompkins paper reported 99.3 % of beats detected.

@@ -15,7 +15,7 @@
 [Documentation](https://tzovaravasiliki.github.io/ecg-analyzer) ·
 [Algorithm](docs/algorithm.md) ·
 [Real-time detector](docs/streaming.md) ·
-[Benchmark](benchmarks/results.md)
+[MIT-BIH: 99.4 % Se](benchmarks/results.md)
 
 </div>
 
@@ -113,6 +113,19 @@ Full details and equations: [docs/algorithm.md](docs/algorithm.md).
 
 ![Tachogram, Poincaré plot and spectrum](docs/images/hrv.png)
 
+## Accuracy on MIT-BIH
+
+All 48 records of the [MIT-BIH Arrhythmia Database](https://physionet.org/content/mitdb/), 109,494 cardiologist-annotated
+beats, 150 ms matching window (ANSI/AAMI EC57). Re-run automatically by CI whenever a detector changes.
+
+| Detector | Sensitivity | +P (PPV) | F1 | Mean timing error |
+|---|---:|---:|---:|---:|
+| Offline (zero-phase) | **99.37 %** | **99.19 %** | 99.28 % | 4.5 ms |
+| Streaming (causal, real time) | **99.04 %** | **99.69 %** | 99.37 % | 10.4 ms |
+
+For comparison, Pan & Tompkins (1985) reported 99.3 % of beats detected on this database.
+Per-record results: [benchmarks/results.md](benchmarks/results.md).
+
 ## Performance
 
 30-minute recording at 360 Hz (`python benchmarks/speed.py`):
@@ -160,7 +173,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). VS Code users get ready-made run configu
 
 ## Roadmap
 
-- [ ] Publish MIT-BIH results for all 48 records in the README
+- [x] MIT-BIH results for all 48 records
+- [ ] Improve offline performance on noisy records (114, 207)
 - [ ] QRS width and QT interval estimation
 - [ ] Atrial-fibrillation detection from RR irregularity
 - [ ] Sample entropy and DFA α1
