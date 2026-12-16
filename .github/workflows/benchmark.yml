@@ -9,6 +9,14 @@ on:
         description: "Minutes per record (empty = full 30 min)"
         required: false
         default: ""
+  push:
+    branches: [main]
+    paths: # re-benchmark whenever the detectors change
+      - "src/ecg_analyzer/detection.py"
+      - "src/ecg_analyzer/streaming.py"
+      - "src/ecg_analyzer/filters.py"
+      - "benchmarks/mitbih.py"
+      - ".github/workflows/benchmark.yml"
   schedule:
     - cron: "17 3 1 * *" # monthly, to catch regressions
 
