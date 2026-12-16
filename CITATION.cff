@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ECG Analyzer: offline and real-time Pan-Tompkins R-peak detection and HRV analysis"
+authors:
+  - family-names: Tzovara
+    given-names: Vasiliki
+    affiliation: "University of Thessaly"
+version: 0.2.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/tzovaravasiliki/ecg-analyzer"
+keywords: [ECG, HRV, Pan-Tompkins, biomedical signal processing, real-time]

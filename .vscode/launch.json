@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ECG: demo",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ecg_analyzer",
+      "args": ["demo"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ECG: sample CSV",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ecg_analyzer",
+      "args": ["csv", "data/sample_ecg.csv"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ECG: real-time stream",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ecg_analyzer",
+      "args": ["stream", "--duration", "30"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Web app (Streamlit)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "app/streamlit_app.py"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-q"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+site_name: ECG Analyzer
+site_description: Single-lead ECG analysis — offline and real-time Pan-Tompkins, heart rate and HRV
+site_author: Vasiliki Tzovara
+repo_url: https://github.com/tzovaravasiliki/ecg-analyzer
+repo_name: ecg-analyzer
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: red
+      accent: red
+      toggle: { icon: material/brightness-7, name: Dark mode }
+    - scheme: slate
+      primary: red
+      accent: red
+      toggle: { icon: material/brightness-4, name: Light mode }
+  features: [navigation.sections, content.code.copy, search.highlight]
+  icon:
+    logo: material/heart-pulse
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Algorithm: algorithm.md
+  - Real-time detection: streaming.md
+  - Validation: validation.md
+  - API reference: api.md
+  - Changelog: changelog.md
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+            show_source: false
+            members_order: source
+            separate_signature: true
+            show_signature_annotations: true
+            merge_init_into_class: true
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
