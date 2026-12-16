@@ -1,0 +1,1106 @@
+[
+ {
+  "record": "100",
+  "paced": false,
+  "beats": 2273,
+  "offline": {
+   "tp": 2273,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 0.16620227794886835,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 2272,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 4.97970461658842,
+   "sensitivity": 0.9995600527936648,
+   "ppv": 1.0,
+   "f1": 0.9997799779977998
+  }
+ },
+ {
+  "record": "101",
+  "paced": false,
+  "beats": 1865,
+  "offline": {
+   "tp": 1864,
+   "fp": 4,
+   "fn": 1,
+   "mean_abs_error_ms": 1.2547687172150692,
+   "sensitivity": 0.9994638069705094,
+   "ppv": 0.9978586723768736,
+   "f1": 0.9986605946959549
+  },
+  "streaming": {
+   "tp": 1864,
+   "fp": 4,
+   "fn": 1,
+   "mean_abs_error_ms": 7.97269909394373,
+   "sensitivity": 0.9994638069705094,
+   "ppv": 0.9978586723768736,
+   "f1": 0.9986605946959549
+  }
+ },
+ {
+  "record": "102",
+  "paced": true,
+  "beats": 2187,
+  "offline": {
+   "tp": 2187,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 41.5142508763908,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 2187,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 52.089366458365085,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  }
+ },
+ {
+  "record": "103",
+  "paced": false,
+  "beats": 2084,
+  "offline": {
+   "tp": 2083,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 0.19869845842001388,
+   "sensitivity": 0.9995201535508638,
+   "ppv": 1.0,
+   "f1": 0.9997600191984641
+  },
+  "streaming": {
+   "tp": 2083,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 4.5420600629434045,
+   "sensitivity": 0.9995201535508638,
+   "ppv": 1.0,
+   "f1": 0.9997600191984641
+  }
+ },
+ {
+  "record": "104",
+  "paced": true,
+  "beats": 2229,
+  "offline": {
+   "tp": 2228,
+   "fp": 1,
+   "fn": 1,
+   "mean_abs_error_ms": 21.224815479752642,
+   "sensitivity": 0.9995513683266039,
+   "ppv": 0.9995513683266039,
+   "f1": 0.9995513683266039
+  },
+  "streaming": {
+   "tp": 2221,
+   "fp": 2,
+   "fn": 8,
+   "mean_abs_error_ms": 53.10921006553604,
+   "sensitivity": 0.9964109466128309,
+   "ppv": 0.9991003148897886,
+   "f1": 0.9977538185085354
+  }
+ },
+ {
+  "record": "105",
+  "paced": false,
+  "beats": 2572,
+  "offline": {
+   "tp": 2563,
+   "fp": 42,
+   "fn": 9,
+   "mean_abs_error_ms": 1.283218450600425,
+   "sensitivity": 0.9965007776049767,
+   "ppv": 0.9838771593090211,
+   "f1": 0.9901487347884875
+  },
+  "streaming": {
+   "tp": 2557,
+   "fp": 24,
+   "fn": 15,
+   "mean_abs_error_ms": 9.022074479641942,
+   "sensitivity": 0.9941679626749611,
+   "ppv": 0.9907012785741961,
+   "f1": 0.9924315932466524
+  }
+ },
+ {
+  "record": "106",
+  "paced": false,
+  "beats": 2027,
+  "offline": {
+   "tp": 2025,
+   "fp": 1,
+   "fn": 2,
+   "mean_abs_error_ms": 1.9355281207133062,
+   "sensitivity": 0.9990133201776024,
+   "ppv": 0.9995064165844028,
+   "f1": 0.999259807549963
+  },
+  "streaming": {
+   "tp": 2021,
+   "fp": 0,
+   "fn": 6,
+   "mean_abs_error_ms": 5.962394854032658,
+   "sensitivity": 0.9970399605328071,
+   "ppv": 1.0,
+   "f1": 0.9985177865612648
+  }
+ },
+ {
+  "record": "107",
+  "paced": true,
+  "beats": 2137,
+  "offline": {
+   "tp": 2128,
+   "fp": 1,
+   "fn": 9,
+   "mean_abs_error_ms": 6.321794068504595,
+   "sensitivity": 0.9957884885353299,
+   "ppv": 0.9995302959135745,
+   "f1": 0.9976558837318331
+  },
+  "streaming": {
+   "tp": 2129,
+   "fp": 0,
+   "fn": 8,
+   "mean_abs_error_ms": 34.536297688012105,
+   "sensitivity": 0.9962564342536265,
+   "ppv": 1.0,
+   "f1": 0.9981247069854664
+  }
+ },
+ {
+  "record": "108",
+  "paced": false,
+  "beats": 1763,
+  "offline": {
+   "tp": 1759,
+   "fp": 273,
+   "fn": 4,
+   "mean_abs_error_ms": 12.590802855157603,
+   "sensitivity": 0.9977311401020987,
+   "ppv": 0.8656496062992126,
+   "f1": 0.9270092226613966
+  },
+  "streaming": {
+   "tp": 1754,
+   "fp": 7,
+   "fn": 9,
+   "mean_abs_error_ms": 13.830292664386164,
+   "sensitivity": 0.994895065229722,
+   "ppv": 0.9960249858035207,
+   "f1": 0.9954597048808173
+  }
+ },
+ {
+  "record": "109",
+  "paced": false,
+  "beats": 2532,
+  "offline": {
+   "tp": 2528,
+   "fp": 0,
+   "fn": 4,
+   "mean_abs_error_ms": 1.3372450773558369,
+   "sensitivity": 0.9984202211690363,
+   "ppv": 1.0,
+   "f1": 0.9992094861660079
+  },
+  "streaming": {
+   "tp": 2526,
+   "fp": 0,
+   "fn": 6,
+   "mean_abs_error_ms": 9.498988299463358,
+   "sensitivity": 0.9976303317535545,
+   "ppv": 1.0,
+   "f1": 0.9988137603795968
+  }
+ },
+ {
+  "record": "111",
+  "paced": false,
+  "beats": 2124,
+  "offline": {
+   "tp": 2123,
+   "fp": 1,
+   "fn": 1,
+   "mean_abs_error_ms": 6.510702883759879,
+   "sensitivity": 0.9995291902071564,
+   "ppv": 0.9995291902071564,
+   "f1": 0.9995291902071564
+  },
+  "streaming": {
+   "tp": 2123,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 4.43031349767101,
+   "sensitivity": 0.9995291902071564,
+   "ppv": 1.0,
+   "f1": 0.9997645396750647
+  }
+ },
+ {
+  "record": "112",
+  "paced": false,
+  "beats": 2539,
+  "offline": {
+   "tp": 2539,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 2.2559187781716337,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 2538,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 3.5581385167673583,
+   "sensitivity": 0.9996061441512406,
+   "ppv": 1.0,
+   "f1": 0.9998030332873744
+  }
+ },
+ {
+  "record": "113",
+  "paced": false,
+  "beats": 1795,
+  "offline": {
+   "tp": 1795,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 0.5865057257814918,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 1794,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 3.929765886287625,
+   "sensitivity": 0.9994428969359331,
+   "ppv": 1.0,
+   "f1": 0.9997213708553914
+  }
+ },
+ {
+  "record": "114",
+  "paced": false,
+  "beats": 1879,
+  "offline": {
+   "tp": 1520,
+   "fp": 160,
+   "fn": 359,
+   "mean_abs_error_ms": 20.568347953216374,
+   "sensitivity": 0.8089409260244811,
+   "ppv": 0.9047619047619048,
+   "f1": 0.8541725203708906
+  },
+  "streaming": {
+   "tp": 1840,
+   "fp": 1,
+   "fn": 39,
+   "mean_abs_error_ms": 21.040157004830917,
+   "sensitivity": 0.9792442788717403,
+   "ppv": 0.9994568169473113,
+   "f1": 0.9892473118279571
+  }
+ },
+ {
+  "record": "115",
+  "paced": false,
+  "beats": 1953,
+  "offline": {
+   "tp": 1953,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 1.2317232747340272,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 1952,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 1.8485314207650272,
+   "sensitivity": 0.9994879672299027,
+   "ppv": 1.0,
+   "f1": 0.9997439180537773
+  }
+ },
+ {
+  "record": "116",
+  "paced": false,
+  "beats": 2412,
+  "offline": {
+   "tp": 2388,
+   "fp": 3,
+   "fn": 24,
+   "mean_abs_error_ms": 0.7025870091196725,
+   "sensitivity": 0.9900497512437811,
+   "ppv": 0.998745294855709,
+   "f1": 0.9943785134291069
+  },
+  "streaming": {
+   "tp": 2387,
+   "fp": 1,
+   "fn": 25,
+   "mean_abs_error_ms": 4.256854256854257,
+   "sensitivity": 0.9896351575456053,
+   "ppv": 0.9995812395309883,
+   "f1": 0.9945833333333333
+  }
+ },
+ {
+  "record": "117",
+  "paced": false,
+  "beats": 1535,
+  "offline": {
+   "tp": 1535,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 20.31306550850525,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 1534,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 20.878603505722147,
+   "sensitivity": 0.9993485342019544,
+   "ppv": 1.0,
+   "f1": 0.9996741609644835
+  }
+ },
+ {
+  "record": "118",
+  "paced": false,
+  "beats": 2278,
+  "offline": {
+   "tp": 2278,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 5.03853282606575,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 2278,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 4.54589796117452,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  }
+ },
+ {
+  "record": "119",
+  "paced": false,
+  "beats": 1987,
+  "offline": {
+   "tp": 1987,
+   "fp": 3,
+   "fn": 0,
+   "mean_abs_error_ms": 3.343957948890007,
+   "sensitivity": 1.0,
+   "ppv": 0.9984924623115577,
+   "f1": 0.9992456625597184
+  },
+  "streaming": {
+   "tp": 1987,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 11.590616786892578,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  }
+ },
+ {
+  "record": "121",
+  "paced": false,
+  "beats": 1863,
+  "offline": {
+   "tp": 1861,
+   "fp": 0,
+   "fn": 2,
+   "mean_abs_error_ms": 0.492566720401218,
+   "sensitivity": 0.9989264626945786,
+   "ppv": 1.0,
+   "f1": 0.9994629430719656
+  },
+  "streaming": {
+   "tp": 1861,
+   "fp": 0,
+   "fn": 2,
+   "mean_abs_error_ms": 8.558719923577526,
+   "sensitivity": 0.9989264626945786,
+   "ppv": 1.0,
+   "f1": 0.9994629430719656
+  }
+ },
+ {
+  "record": "122",
+  "paced": false,
+  "beats": 2476,
+  "offline": {
+   "tp": 2476,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 0.5351373182552505,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 2475,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 7.184062850729518,
+   "sensitivity": 0.9995961227786753,
+   "ppv": 1.0,
+   "f1": 0.9997980206018987
+  }
+ },
+ {
+  "record": "123",
+  "paced": false,
+  "beats": 1518,
+  "offline": {
+   "tp": 1515,
+   "fp": 0,
+   "fn": 3,
+   "mean_abs_error_ms": 1.8335166850018336,
+   "sensitivity": 0.9980237154150198,
+   "ppv": 1.0,
+   "f1": 0.9990108803165183
+  },
+  "streaming": {
+   "tp": 1515,
+   "fp": 0,
+   "fn": 3,
+   "mean_abs_error_ms": 2.706270627062706,
+   "sensitivity": 0.9980237154150198,
+   "ppv": 1.0,
+   "f1": 0.9990108803165183
+  }
+ },
+ {
+  "record": "124",
+  "paced": false,
+  "beats": 1619,
+  "offline": {
+   "tp": 1613,
+   "fp": 0,
+   "fn": 6,
+   "mean_abs_error_ms": 0.7353447682027967,
+   "sensitivity": 0.9962940086473132,
+   "ppv": 1.0,
+   "f1": 0.9981435643564356
+  },
+  "streaming": {
+   "tp": 1611,
+   "fp": 0,
+   "fn": 8,
+   "mean_abs_error_ms": 7.334988619904822,
+   "sensitivity": 0.9950586781964176,
+   "ppv": 1.0,
+   "f1": 0.9975232198142415
+  }
+ },
+ {
+  "record": "200",
+  "paced": false,
+  "beats": 2601,
+  "offline": {
+   "tp": 2597,
+   "fp": 1,
+   "fn": 4,
+   "mean_abs_error_ms": 2.101784109870363,
+   "sensitivity": 0.9984621299500193,
+   "ppv": 0.9996150885296382,
+   "f1": 0.9990382765916523
+  },
+  "streaming": {
+   "tp": 2596,
+   "fp": 0,
+   "fn": 5,
+   "mean_abs_error_ms": 7.398133881184728,
+   "sensitivity": 0.998077662437524,
+   "ppv": 1.0,
+   "f1": 0.9990379064845103
+  }
+ },
+ {
+  "record": "201",
+  "paced": false,
+  "beats": 1963,
+  "offline": {
+   "tp": 1912,
+   "fp": 0,
+   "fn": 51,
+   "mean_abs_error_ms": 1.2944560669456067,
+   "sensitivity": 0.9740193581253184,
+   "ppv": 1.0,
+   "f1": 0.9868387096774193
+  },
+  "streaming": {
+   "tp": 1909,
+   "fp": 0,
+   "fn": 54,
+   "mean_abs_error_ms": 5.5861125662068565,
+   "sensitivity": 0.9724910850738665,
+   "ppv": 1.0,
+   "f1": 0.9860537190082646
+  }
+ },
+ {
+  "record": "202",
+  "paced": false,
+  "beats": 2136,
+  "offline": {
+   "tp": 2129,
+   "fp": 0,
+   "fn": 7,
+   "mean_abs_error_ms": 0.4188194770627838,
+   "sensitivity": 0.9967228464419475,
+   "ppv": 1.0,
+   "f1": 0.9983587338804221
+  },
+  "streaming": {
+   "tp": 2128,
+   "fp": 0,
+   "fn": 8,
+   "mean_abs_error_ms": 6.422305764411028,
+   "sensitivity": 0.9962546816479401,
+   "ppv": 1.0,
+   "f1": 0.99812382739212
+  }
+ },
+ {
+  "record": "203",
+  "paced": false,
+  "beats": 2980,
+  "offline": {
+   "tp": 2901,
+   "fp": 15,
+   "fn": 79,
+   "mean_abs_error_ms": 2.58052778735302,
+   "sensitivity": 0.973489932885906,
+   "ppv": 0.9948559670781894,
+   "f1": 0.984056987788331
+  },
+  "streaming": {
+   "tp": 2790,
+   "fp": 8,
+   "fn": 190,
+   "mean_abs_error_ms": 8.018717642373558,
+   "sensitivity": 0.9362416107382551,
+   "ppv": 0.9971408148677627,
+   "f1": 0.9657320872274143
+  }
+ },
+ {
+  "record": "205",
+  "paced": false,
+  "beats": 2656,
+  "offline": {
+   "tp": 2653,
+   "fp": 0,
+   "fn": 3,
+   "mean_abs_error_ms": 0.31410981279055156,
+   "sensitivity": 0.9988704819277109,
+   "ppv": 1.0,
+   "f1": 0.9994349218308534
+  },
+  "streaming": {
+   "tp": 2650,
+   "fp": 0,
+   "fn": 6,
+   "mean_abs_error_ms": 5.114255765199162,
+   "sensitivity": 0.9977409638554217,
+   "ppv": 1.0,
+   "f1": 0.998869204673954
+  }
+ },
+ {
+  "record": "207",
+  "paced": false,
+  "beats": 1860,
+  "offline": {
+   "tp": 1853,
+   "fp": 366,
+   "fn": 7,
+   "mean_abs_error_ms": 2.151166276908317,
+   "sensitivity": 0.9962365591397849,
+   "ppv": 0.8350608382154123,
+   "f1": 0.9085560186320175
+  },
+  "streaming": {
+   "tp": 1852,
+   "fp": 273,
+   "fn": 8,
+   "mean_abs_error_ms": 11.05261579073674,
+   "sensitivity": 0.9956989247311828,
+   "ppv": 0.8715294117647059,
+   "f1": 0.9294855708908406
+  }
+ },
+ {
+  "record": "208",
+  "paced": false,
+  "beats": 2955,
+  "offline": {
+   "tp": 2935,
+   "fp": 2,
+   "fn": 20,
+   "mean_abs_error_ms": 23.305886806738595,
+   "sensitivity": 0.9932318104906938,
+   "ppv": 0.9993190330268982,
+   "f1": 0.996266123557366
+  },
+  "streaming": {
+   "tp": 2742,
+   "fp": 2,
+   "fn": 213,
+   "mean_abs_error_ms": 15.288921306426777,
+   "sensitivity": 0.9279187817258884,
+   "ppv": 0.999271137026239,
+   "f1": 0.9622740831724863
+  }
+ },
+ {
+  "record": "209",
+  "paced": false,
+  "beats": 3005,
+  "offline": {
+   "tp": 3005,
+   "fp": 3,
+   "fn": 0,
+   "mean_abs_error_ms": 1.3394342762063227,
+   "sensitivity": 1.0,
+   "ppv": 0.9990026595744681,
+   "f1": 0.9995010809911857
+  },
+  "streaming": {
+   "tp": 3005,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 2.143649473100388,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  }
+ },
+ {
+  "record": "210",
+  "paced": false,
+  "beats": 2650,
+  "offline": {
+   "tp": 2623,
+   "fp": 4,
+   "fn": 27,
+   "mean_abs_error_ms": 0.5962214597365189,
+   "sensitivity": 0.989811320754717,
+   "ppv": 0.9984773505900266,
+   "f1": 0.9941254500663256
+  },
+  "streaming": {
+   "tp": 2579,
+   "fp": 1,
+   "fn": 71,
+   "mean_abs_error_ms": 6.780190426952738,
+   "sensitivity": 0.9732075471698113,
+   "ppv": 0.9996124031007751,
+   "f1": 0.9862332695984702
+  }
+ },
+ {
+  "record": "212",
+  "paced": false,
+  "beats": 2748,
+  "offline": {
+   "tp": 2748,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 0.7288128740093807,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 2747,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 4.653561460987744,
+   "sensitivity": 0.9996360989810772,
+   "ppv": 1.0,
+   "f1": 0.9998180163785259
+  }
+ },
+ {
+  "record": "213",
+  "paced": false,
+  "beats": 3251,
+  "offline": {
+   "tp": 3249,
+   "fp": 0,
+   "fn": 2,
+   "mean_abs_error_ms": 1.8356075373619234,
+   "sensitivity": 0.9993848046754845,
+   "ppv": 1.0,
+   "f1": 0.9996923076923078
+  },
+  "streaming": {
+   "tp": 3247,
+   "fp": 0,
+   "fn": 4,
+   "mean_abs_error_ms": 5.851555281798583,
+   "sensitivity": 0.9987696093509689,
+   "ppv": 1.0,
+   "f1": 0.9993844259772237
+  }
+ },
+ {
+  "record": "214",
+  "paced": false,
+  "beats": 2262,
+  "offline": {
+   "tp": 2259,
+   "fp": 0,
+   "fn": 3,
+   "mean_abs_error_ms": 0.7795976587477251,
+   "sensitivity": 0.9986737400530504,
+   "ppv": 1.0,
+   "f1": 0.9993364299933643
+  },
+  "streaming": {
+   "tp": 2257,
+   "fp": 0,
+   "fn": 5,
+   "mean_abs_error_ms": 6.96229015901147,
+   "sensitivity": 0.997789566755084,
+   "ppv": 1.0,
+   "f1": 0.9988935605222394
+  }
+ },
+ {
+  "record": "215",
+  "paced": false,
+  "beats": 3363,
+  "offline": {
+   "tp": 3361,
+   "fp": 0,
+   "fn": 2,
+   "mean_abs_error_ms": 2.143872524711561,
+   "sensitivity": 0.9994052928932501,
+   "ppv": 1.0,
+   "f1": 0.9997025580011898
+  },
+  "streaming": {
+   "tp": 3360,
+   "fp": 0,
+   "fn": 3,
+   "mean_abs_error_ms": 2.541335978835979,
+   "sensitivity": 0.9991079393398751,
+   "ppv": 1.0,
+   "f1": 0.9995537706381079
+  }
+ },
+ {
+  "record": "217",
+  "paced": true,
+  "beats": 2208,
+  "offline": {
+   "tp": 2201,
+   "fp": 1,
+   "fn": 7,
+   "mean_abs_error_ms": 9.403553940128225,
+   "sensitivity": 0.9968297101449275,
+   "ppv": 0.9995458673932789,
+   "f1": 0.9981859410430839
+  },
+  "streaming": {
+   "tp": 2203,
+   "fp": 1,
+   "fn": 5,
+   "mean_abs_error_ms": 47.22978766328743,
+   "sensitivity": 0.9977355072463768,
+   "ppv": 0.9995462794918331,
+   "f1": 0.9986400725294651
+  }
+ },
+ {
+  "record": "219",
+  "paced": false,
+  "beats": 2154,
+  "offline": {
+   "tp": 2149,
+   "fp": 0,
+   "fn": 5,
+   "mean_abs_error_ms": 0.5325474380848975,
+   "sensitivity": 0.9976787372330548,
+   "ppv": 1.0,
+   "f1": 0.9988380199860563
+  },
+  "streaming": {
+   "tp": 2154,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 5.345352316104405,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  }
+ },
+ {
+  "record": "220",
+  "paced": false,
+  "beats": 2048,
+  "offline": {
+   "tp": 2048,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 1.312934027777778,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 2046,
+   "fp": 0,
+   "fn": 2,
+   "mean_abs_error_ms": 2.4234278266536333,
+   "sensitivity": 0.9990234375,
+   "ppv": 1.0,
+   "f1": 0.9995114802149487
+  }
+ },
+ {
+  "record": "221",
+  "paced": false,
+  "beats": 2427,
+  "offline": {
+   "tp": 2423,
+   "fp": 0,
+   "fn": 4,
+   "mean_abs_error_ms": 0.6385564268354197,
+   "sensitivity": 0.9983518747424804,
+   "ppv": 1.0,
+   "f1": 0.9991752577319588
+  },
+  "streaming": {
+   "tp": 2420,
+   "fp": 0,
+   "fn": 7,
+   "mean_abs_error_ms": 5.469467401285583,
+   "sensitivity": 0.9971157807993407,
+   "ppv": 1.0,
+   "f1": 0.9985558077161131
+  }
+ },
+ {
+  "record": "222",
+  "paced": false,
+  "beats": 2483,
+  "offline": {
+   "tp": 2464,
+   "fp": 4,
+   "fn": 19,
+   "mean_abs_error_ms": 1.324630230880231,
+   "sensitivity": 0.9923479661699557,
+   "ppv": 0.9983792544570502,
+   "f1": 0.9953544738436679
+  },
+  "streaming": {
+   "tp": 2462,
+   "fp": 2,
+   "fn": 21,
+   "mean_abs_error_ms": 13.970123657369799,
+   "sensitivity": 0.9915424889246879,
+   "ppv": 0.9991883116883117,
+   "f1": 0.9953507176066303
+  }
+ },
+ {
+  "record": "223",
+  "paced": false,
+  "beats": 2605,
+  "offline": {
+   "tp": 2595,
+   "fp": 0,
+   "fn": 10,
+   "mean_abs_error_ms": 1.8240205523442516,
+   "sensitivity": 0.9961612284069098,
+   "ppv": 1.0,
+   "f1": 0.9980769230769231
+  },
+  "streaming": {
+   "tp": 2559,
+   "fp": 0,
+   "fn": 46,
+   "mean_abs_error_ms": 5.315661499717772,
+   "sensitivity": 0.982341650671785,
+   "ppv": 1.0,
+   "f1": 0.9910921766072812
+  }
+ },
+ {
+  "record": "228",
+  "paced": false,
+  "beats": 2053,
+  "offline": {
+   "tp": 2043,
+   "fp": 7,
+   "fn": 10,
+   "mean_abs_error_ms": 1.7988252569750367,
+   "sensitivity": 0.9951290793960058,
+   "ppv": 0.9965853658536585,
+   "f1": 0.9958566902266635
+  },
+  "streaming": {
+   "tp": 1802,
+   "fp": 6,
+   "fn": 251,
+   "mean_abs_error_ms": 8.894438278456038,
+   "sensitivity": 0.8777398928397467,
+   "ppv": 0.9966814159292036,
+   "f1": 0.9334369334369335
+  }
+ },
+ {
+  "record": "230",
+  "paced": false,
+  "beats": 2256,
+  "offline": {
+   "tp": 2256,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 2.977245862884161,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 2256,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 2.0599389282899923,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  }
+ },
+ {
+  "record": "231",
+  "paced": false,
+  "beats": 1571,
+  "offline": {
+   "tp": 1571,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 0.976023764056864,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  },
+  "streaming": {
+   "tp": 1571,
+   "fp": 0,
+   "fn": 0,
+   "mean_abs_error_ms": 6.032958483626848,
+   "sensitivity": 1.0,
+   "ppv": 1.0,
+   "f1": 1.0
+  }
+ },
+ {
+  "record": "232",
+  "paced": false,
+  "beats": 1780,
+  "offline": {
+   "tp": 1780,
+   "fp": 2,
+   "fn": 0,
+   "mean_abs_error_ms": 2.2924469413233464,
+   "sensitivity": 1.0,
+   "ppv": 0.9988776655443322,
+   "f1": 0.9994385176866928
+  },
+  "streaming": {
+   "tp": 1780,
+   "fp": 1,
+   "fn": 0,
+   "mean_abs_error_ms": 2.4235330836454434,
+   "sensitivity": 1.0,
+   "ppv": 0.9994385176866929,
+   "f1": 0.9997191800056164
+  }
+ },
+ {
+  "record": "233",
+  "paced": false,
+  "beats": 3079,
+  "offline": {
+   "tp": 3077,
+   "fp": 0,
+   "fn": 2,
+   "mean_abs_error_ms": 3.3817210125302424,
+   "sensitivity": 0.9993504384540435,
+   "ppv": 1.0,
+   "f1": 0.9996751137102015
+  },
+  "streaming": {
+   "tp": 3073,
+   "fp": 0,
+   "fn": 6,
+   "mean_abs_error_ms": 10.735076110930326,
+   "sensitivity": 0.9980513153621305,
+   "ppv": 1.0,
+   "f1": 0.9990247074122237
+  }
+ },
+ {
+  "record": "234",
+  "paced": false,
+  "beats": 2753,
+  "offline": {
+   "tp": 2752,
+   "fp": 0,
+   "fn": 1,
+   "mean_abs_error_ms": 0.1413113695090439,
+   "sensitivity": 0.9996367598982928,
+   "ppv": 1.0,
+   "f1": 0.9998183469573115
+  },
+  "streaming": {
+   "tp": 2750,
+   "fp": 0,
+   "fn": 3,
+   "mean_abs_error_ms": 5.65050505050505,
+   "sensitivity": 0.9989102796948783,
+   "ppv": 1.0,
+   "f1": 0.9994548428130111
+  }
+ }
+]
